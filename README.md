@@ -14,7 +14,7 @@ Both systems share the same database, so changes made by the admin are reflected
 
 ### Step 1: Install Dependencies
 ```bash
-cd "c:\Users\Abhishek\OneDrive\Desktop\EC"
+
 npm install
 ```
 
