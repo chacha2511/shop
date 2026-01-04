@@ -1,0 +1,25 @@
+{
+    "userLogins": 0,
+    "adminLogins": 3,
+    "loginHistory": [
+        {
+            "type": "admin",
+            "timestamp": "2026-01-04T10:53:09.744Z",
+            "email": "admin@gmail.com"
+        },
+        {
+            "type": "admin",
+            "timestamp": "2026-01-04T12:08:24.428Z",
+            "email": "admin@gmail.com"
+        },
+        {
+            "type": "admin",
+            "timestamp": "2026-01-04T12:08:25.711Z",
+            "email": "admin@gmail.com"
+        }
+    ],
+    "adminCredentials": {
+        "email": "admin@gmail.com",
+        "password": "admin"
+    }
+}

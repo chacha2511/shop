@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopyCart - Electronics Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">ShopyCart</div>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search your product..." />
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="header-actions">
+                <button class="user-btn">👤</button>
+                <a href="cart.html" class="cart-icon-btn">
+                    🛒
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </a>
+                <button class="language-btn">🌐</button>
+                <button class="login-btn" id="loginBtn">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Sidebar Categories -->
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <div class="categories" id="categoriesContainer">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="airpods">Airpods</button>
+                <button class="category-btn" data-category="camera">Camera</button>
+                <button class="category-btn" data-category="earphones">Earphones</button>
+                <button class="category-btn" data-category="mobile">Mobile</button>
+                <button class="category-btn" data-category="mouse">Mouse</button>
+                <button class="category-btn" data-category="printers">Printers</button>
+                <button class="category-btn" data-category="processor">Processor</button>
+                <button class="category-btn" data-category="refrigerator">Refrigerator</button>
+                <button class="category-btn" data-category="speakers">Speakers</button>
+                <button class="category-btn" data-category="trimmers">Trimmers</button>
+                <button class="category-btn" data-category="tv">TV</button>
+                <button class="category-btn" data-category="watches">Watches</button>
+            </div>
+        </aside>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <!-- Category Banner -->
+            <div class="category-banner" id="categoryBanner" style="display: none;">
+                <!-- Content will be inserted by JavaScript -->
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be inserted here by JavaScript -->
+            </div>
+        </section>
+    </div>
+
+    <!-- Admin Credentials Modal -->
+    <div id="credentialsModal" class="modal hidden">
+        <div class="modal-content credentials-modal">
+            <h2>Admin Login Details</h2>
+            <div class="credentials-info">
+                <p><strong>Email:</strong> <span>admin@gmail.com</span></p>
+                <p><strong>Password:</strong> <span>admin</span></p>
+            </div>
+            <button class="close-btn" id="closeCredentials">Close</button>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal hidden">
+        <div class="modal-content login-modal">
+            <div class="login-container">
+                <div class="login-image">
+                    <img src="banner/signin.gif" alt="Sign In" />
+                </div>
+                <div class="login-form-container">
+                    <h2>Login</h2>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Password" required>
+                        </div>
+                        <a href="#" class="forgot-password" onclick="return false;">Forgot Password?</a>
+                        <button type="submit" class="login-submit-btn">Login</button>
+                        <p class="signup-link">Don't have an account? <a href="#" onclick="return false;">Register</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Page Modal -->
+    <div id="cartModal" class="modal hidden">
+        <div class="modal-content cart-modal">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <button class="close-modal-btn" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be displayed here -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total:</strong> <span id="cartTotal">Rs.0.00</span>
+                </div>
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 ShopyCart. All rights reserved. | Developed by <strong>Abhishek Thakur</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
